@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "Bilibili Sanlian Ads creation configuration lookup (创编配置查询). Use before saving any ad to resolve the selectable values a save request depends on - promotion purposes, promotion content, optimization targets and bid ranges, targeting dimensions, deliverable apps/games/goods/live rooms/B mini apps and mini games, deliverable archives, dynamics, local"
+}
